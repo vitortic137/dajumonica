@@ -22,7 +22,7 @@ export default function BeforeAfterSlider({ before, after, alt = "" }: Props) {
   return (
     <div
       ref={ref}
-      className="relative w-full h-full select-none overflow-hidden rounded-lg cursor-ew-resize touch-none"
+      className="relative h-full w-full cursor-ew-resize select-none overflow-hidden rounded-lg touch-none"
       onMouseDown={(e) => {
         dragging.current = true;
         move(e.clientX);
@@ -33,34 +33,27 @@ export default function BeforeAfterSlider({ before, after, alt = "" }: Props) {
       onTouchStart={(e) => move(e.touches[0].clientX)}
       onTouchMove={(e) => move(e.touches[0].clientX)}
     >
-      <img src={after} alt={`Depois ${alt}`} className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
-      <div
-        className="absolute inset-0 overflow-hidden"
-        style={{ width: `${pos}%` }}
-      >
-        <img
-          src={before}
-          alt={`Antes ${alt}`}
-          className="absolute inset-0 h-full object-cover"
-          style={{ width: `${(100 / pos) * 100}%`, maxWidth: "none" }}
-          loading="lazy"
-        />
-      </div>
+      <img src={after} alt={`Depois ${alt}`} className="absolute inset-0 h-full w-full object-cover object-center" loading="lazy" />
+      <img
+        src={before}
+        alt={`Antes ${alt}`}
+        className="absolute inset-0 h-full w-full object-cover object-center"
+        style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}
+        loading="lazy"
+      />
 
-      {/* Labels */}
-      <span className="absolute top-3 left-3 px-2 py-1 text-[10px] tracking-[0.2em] uppercase bg-background/80 backdrop-blur-sm rounded font-body">
+      <span className="absolute left-3 top-3 rounded bg-background/80 px-2 py-1 font-body text-[10px] uppercase tracking-[0.2em] backdrop-blur-sm">
         Antes
       </span>
-      <span className="absolute top-3 right-3 px-2 py-1 text-[10px] tracking-[0.2em] uppercase bg-primary/90 text-primary-foreground rounded font-body">
+      <span className="absolute right-3 top-3 rounded bg-primary/90 px-2 py-1 font-body text-[10px] uppercase tracking-[0.2em] text-primary-foreground">
         Depois
       </span>
 
-      {/* Handle */}
       <div
-        className="absolute top-0 bottom-0 w-0.5 bg-primary pointer-events-none"
+        className="pointer-events-none absolute bottom-0 top-0 w-0.5 bg-primary"
         style={{ left: `${pos}%` }}
       >
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-primary glow-shadow flex items-center justify-center text-primary-foreground text-xs">
+        <div className="absolute left-1/2 top-1/2 flex h-9 w-9 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-primary text-xs text-primary-foreground glow-shadow">
           ⇆
         </div>
       </div>

@@ -45,7 +45,7 @@ export default function BeforeAfterSection() {
         <div className="mx-auto grid grid-cols-1 md:grid-cols-3 gap-8" style={{ maxWidth: 1100 }}>
           {pairs.map((p, i) => (
             <div key={i} className="flex flex-col gap-3">
-              <div className="relative aspect-[3/4] overflow-hidden rounded-lg">
+              <div className="relative aspect-[4/3] overflow-hidden rounded-lg">
                 <BeforeAfterSlider before={p.before} after={p.after} alt={p.alt} />
               </div>
               <p className="font-body text-xs tracking-wider uppercase text-muted-foreground text-center">

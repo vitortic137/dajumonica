@@ -4,7 +4,7 @@ import { SALON_LOCATION_SHORT } from "@/config/contact";
 
 export default function HeroSection() {
   return (
-    <section id="inicio" className="relative flex min-h-[100svh] items-center overflow-hidden bg-black pb-24 md:min-h-screen md:items-end md:bg-background md:pb-32">
+    <section id="inicio" className="relative flex min-h-[calc(100svh-1.5rem)] items-center overflow-hidden bg-[radial-gradient(ellipse_at_center,_#171219_0%,_#0c0b0d_56%,_#000000_100%)] pb-20 md:min-h-screen md:items-end md:bg-background md:pb-32">
       <picture className="absolute inset-0 hidden md:block">
         <source media="(min-width: 768px)" srcSet={heroDesktop} />
         <img
