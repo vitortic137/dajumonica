@@ -66,8 +66,7 @@ function DajuLogoMark() {
       aria-label="DAJU hair design — início"
       className="flex-shrink-0 inline-flex items-center justify-center rounded-full border-[1.5px] w-12 h-12 md:w-14 md:h-14 min-[1025px]:w-[52px] min-[1025px]:h-[52px] min-[1025px]:absolute min-[1025px]:top-4 min-[1025px]:left-6"
       style={{
-        borderColor: "#FF4FA3",
-        boxShadow: "0 0 12px rgba(255, 79, 163, 0.4)",
+        borderColor: "hsl(var(--accent) / 0.65)",
         backgroundColor: "transparent",
       }}
     >

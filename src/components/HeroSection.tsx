@@ -1,26 +1,16 @@
-import jujuPortrait from "@/assets/juju-portrait-new.webp";
-import jujuPortraitMobile from "@/assets/juju-portrait-new-mobile.webp";
+import heroImage from "@/assets/hero-desktop-new.webp";
 import PrimaryCTA from "./PrimaryCTA";
 import { SALON_LOCATION_SHORT } from "@/config/contact";
 
 export default function HeroSection() {
   return (
     <section id="inicio" className="relative flex min-h-screen items-end overflow-hidden bg-background pb-10 md:pb-32">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_24%_38%,hsl(var(--primary)/0.12),transparent_34%),linear-gradient(90deg,hsl(var(--background)/0.05)_0%,hsl(var(--background)/0.76)_52%,hsl(var(--background))_78%)]" />
-
-      <picture className="absolute inset-y-0 left-0 w-full md:w-[70%]">
-        <source media="(min-width: 768px)" srcSet={jujuPortrait} />
-        <img
-          src={jujuPortraitMobile}
-          alt="Juju Henriquez em pé, usando blazer cinza e calça, em um retrato editorial da DAJU hair design"
-          className="h-full w-full object-contain object-left md:object-left"
-          decoding="async"
-        />
-      </picture>
-
-      <div className="absolute inset-x-0 bottom-0 h-[52%] bg-gradient-to-t from-background via-background/70 to-transparent md:hidden" />
-      <div className="absolute inset-y-0 left-[16%] top-[14%] h-48 w-48 rounded-full bg-[radial-gradient(circle,hsl(var(--neon)/0.62)_0%,hsl(var(--neon)/0.22)_42%,transparent_72%)] mix-blend-screen blur-xl md:left-[19%] md:top-[15%] md:h-56 md:w-56" aria-hidden="true" />
-      <div className="absolute inset-y-0 left-0 hidden w-[68%] bg-gradient-to-r from-transparent via-transparent to-background md:block" aria-hidden="true" />
+      <img
+        src={heroImage}
+        alt="Juju Henriquez usando trench coat bege em um retrato editorial da DAJU hair design"
+        className="absolute inset-0 h-full w-full object-cover object-[28%_center] md:object-center"
+        decoding="async"
+      />
 
       <div className="container relative z-10 w-full">
         <div className="max-w-2xl md:ml-auto md:w-[48%] md:text-right">
