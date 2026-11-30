@@ -16,7 +16,7 @@
     --popover: 20 12% 9%;
     --popover-foreground: 30 36% 93%;
 
-    --primary: 20 36% 55%;            /* #B87E5F cobre rosé */
+    --primary: 330 55% 62%;           /* rosa rosé principal */
     --primary-foreground: 20 14% 5%;
 
     --secondary: 20 12% 12%;
@@ -25,7 +25,7 @@
     --muted: 20 10% 14%;
     --muted-foreground: 26 16% 76%;   /* #C7BBB1 taupe claro — contraste AA no mobile */
 
-    --accent: 30 51% 64%;             /* #D4A574 dourado pálido */
+    --accent: 330 78% 74%;            /* rosa claro de destaque */
     --accent-foreground: 20 14% 5%;
 
     --destructive: 0 84.2% 60.2%;
@@ -43,8 +43,8 @@
     --font-body: 'Inter', sans-serif;
     --font-script: 'Italianno', cursive;
 
-    --gradient-accent: linear-gradient(135deg, hsl(20 36% 55%), hsl(30 51% 64%));
-    --shadow-glow: 0 0 30px hsl(20 36% 55% / 0.18);
+    --gradient-accent: linear-gradient(135deg, hsl(330 55% 62%), hsl(330 78% 74%));
+    --shadow-glow: 0 0 30px hsl(330 55% 62% / 0.18);
   }
 }
 

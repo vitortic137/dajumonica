@@ -42,7 +42,7 @@ function ScissorsDivider() {
       height="16"
       viewBox="0 0 24 24"
       fill="none"
-      stroke="#B89A5D"
+      stroke="hsl(var(--accent))"
       strokeWidth="1.5"
       strokeLinecap="round"
       strokeLinejoin="round"
