@@ -2,11 +2,11 @@ import { Helmet } from "react-helmet-async";
 import Header from "@/components/Header";
 
 import HeroSection from "@/components/HeroSection";
+import AboutSection from "@/components/AboutSection";
+import ServicesSection from "@/components/ServicesSection";
 import BeforeAfterSection from "@/components/BeforeAfterSection";
 import QuizSection from "@/components/quiz-direcao/QuizSection";
-import ServicesSection from "@/components/ServicesSection";
 import TestimonialsSection from "@/components/TestimonialsSection";
-import AboutSection from "@/components/AboutSection";
 import ContactSection from "@/components/ContactSection";
 import WhatsAppButton from "@/components/WhatsAppButton";
 
@@ -24,10 +24,10 @@ const Index = () => {
       <Header />
 
       <HeroSection />
-      <QuizSection />
-      <ServicesSection />
       <AboutSection />
+      <ServicesSection />
       <BeforeAfterSection />
+      <QuizSection />
       <TestimonialsSection />
       <ContactSection />
       <WhatsAppButton />

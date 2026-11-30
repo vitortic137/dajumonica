@@ -1,10 +1,6 @@
 import { Scissors, Palette, Wind, Eye, Home, GraduationCap } from "lucide-react";
 import PrimaryCTA from "./PrimaryCTA";
-
-const WHATSAPP_BASE = (import.meta.env.VITE_WHATSAPP_URL as string) || "https://wa.me/5527996317759";
-const educacaoLink = `${WHATSAPP_BASE.split("?")[0]}?text=${encodeURIComponent(
-  'Oi Juju! Vim pelo botão "Saber Mais" da seção Educação & Direção Criativa no site. Gostaria de saber mais sobre essa mentoria.'
-)}`;
+import { getWhatsAppUrlWithMessage, WHATSAPP_MESSAGES } from "@/config/contact";
 
 const services = [
   {
@@ -12,7 +8,7 @@ const services = [
     icon: Eye,
     title: "Visagismo",
     description:
-      "Leitura técnica do rosto, da textura e do estilo de vida — base de qualquer corte autoral. Sem visagismo, é só um corte. Com visagismo, é um corte feito pra você.",
+      "Leitura técnica do rosto, da textura e do seu estilo de vida — a base de qualquer corte autoral. Sem visagismo, é só um corte. Com visagismo, é um corte feito pra você.",
   },
   {
     id: "servico-corte-autoral",
@@ -42,7 +38,7 @@ const services = [
     title: "Educação & Direção Criativa",
     description:
       "Uma abordagem mais artística e estratégica para corte, cor, textura e construção de imagem. Para profissionais que querem aprofundar técnica, autoria e leitura visual.",
-    cta: { label: "Saber mais", href: educacaoLink },
+    cta: { label: "Saber mais", message: WHATSAPP_MESSAGES.education },
   },
 ];
 
@@ -55,7 +51,7 @@ export default function ServicesSection() {
             Serviços
           </p>
           <h2 className="font-display text-4xl md:text-5xl font-light italic">
-            O que fazemos
+            O que eu faço
           </h2>
         </div>
 
@@ -89,14 +85,14 @@ export default function ServicesSection() {
                   service.description
                 )}
               </p>
-              {(service as any).cta && (
+              {service.cta && (
                 <a
-                  href={(service as any).cta.href}
+                  href={getWhatsAppUrlWithMessage(service.cta.message)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="mt-5 inline-flex items-center font-body text-xs tracking-[0.25em] uppercase text-primary border-b border-primary/40 hover:border-primary hover:text-accent transition-colors pb-1"
                 >
-                  {(service as any).cta.label}
+                  {service.cta.label}
                 </a>
               )}
             </div>
@@ -113,12 +109,12 @@ export default function ServicesSection() {
             <div className="flex items-start gap-5 mb-6">
               <Home className="w-7 h-7 text-primary flex-shrink-0 mt-1" />
               <h3 className="font-display text-3xl md:text-4xl font-light italic">
-                Tudo que uso, você leva pra casa
+                Tudo que eu uso, você leva pra casa
               </h3>
             </div>
             <div className="space-y-4 font-body text-sm md:text-base text-foreground/80 leading-relaxed max-w-3xl">
               <p>
-                Aqui, eu não amarro ninguém a tratamento de salão. Trabalho com uma
+                Eu não amarro ninguém a tratamento de salão. Trabalho com uma
                 linha enxuta de produtos fitoterapêuticos — o que uso no seu
                 atendimento está disponível pra você levar e cuidar do seu cabelo
                 em casa, do seu jeito.
@@ -132,7 +128,7 @@ export default function ServicesSection() {
         </div>
 
         <div className="mt-16 text-center">
-          <PrimaryCTA size="lg">Quero meu horário com a Juju</PrimaryCTA>
+          <PrimaryCTA size="lg" source="services">Quero meu horário com a Juju</PrimaryCTA>
         </div>
       </div>
     </section>

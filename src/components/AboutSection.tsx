@@ -1,4 +1,4 @@
-import jujuPortrait from "@/assets/juju-portrait.png";
+import jujuPortrait from "@/assets/juju-portrait.webp";
 import PrimaryCTA from "./PrimaryCTA";
 
 export default function AboutSection() {
@@ -14,6 +14,7 @@ export default function AboutSection() {
                 alt="Juju Henriquez - DAJU hair design"
                 className="w-full h-auto object-cover aspect-[3/4]"
                 loading="lazy"
+                decoding="async"
               />
             </div>
           </div>
@@ -28,14 +29,14 @@ export default function AboutSection() {
             </h2>
             <div className="space-y-4 font-body text-sm md:text-base text-muted-foreground leading-relaxed">
               <p className="text-foreground font-medium">
-                Sou Juju Henriquez. Não cabeleireira — Hair Designer.
+                Eu não sou cabeleireira. Sou Hair Designer.
               </p>
               <p>
-                Vinte anos lendo presença. Em duas décadas, transformei centenas
-                de cabeças, mas o trabalho real sempre foi outro: alinhar imagem
-                e identidade. Mostrar à pessoa o que valoriza, o que apaga, como
-                se apresentar com segurança ao mundo. Corte, cor, textura —
-                instrumentos. O que entrego é direção.
+                Há vinte anos eu leio presença. Nesse tempo, transformei centenas
+                de cabeças — mas o meu trabalho real sempre foi outro: alinhar
+                imagem e identidade. Eu te mostro o que te valoriza, o que te
+                apaga, como você se apresenta ao mundo com segurança. Corte, cor,
+                textura — pra mim, são instrumentos. O que eu entrego é direção.
               </p>
             </div>
 
@@ -51,24 +52,9 @@ export default function AboutSection() {
             </div>
 
             <div className="mt-10">
-              <PrimaryCTA size="lg">Quero meu horário com a Juju</PrimaryCTA>
+              <PrimaryCTA size="lg" source="about">Quero meu horário com a Juju</PrimaryCTA>
             </div>
           </div>
-        </div>
-
-        {/* Espaço reservado para futura pílula do curso para profissionais.
-            Ative removendo a classe `hidden` ou via CSS `.curso-coming-soon { display: block }`. */}
-        <div
-          className="curso-coming-soon hidden mt-16 max-w-3xl mx-auto p-6 rounded-lg border border-primary/30 text-center"
-          aria-hidden="true"
-          data-placeholder="curso-profissionais"
-        >
-          <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-2">
-            Em breve
-          </p>
-          <p className="font-display text-xl italic">
-            Curso para profissionais — em desenvolvimento
-          </p>
         </div>
       </div>
     </section>

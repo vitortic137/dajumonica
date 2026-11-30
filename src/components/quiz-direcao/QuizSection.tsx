@@ -66,7 +66,7 @@ export default function QuizSection() {
             Descubra sua direção.
           </h2>
           <p className="font-body text-sm md:text-base text-muted-foreground mt-3">
-            Uma leitura sensível da sua imagem. Em menos de 2 minutos.
+            Uma leitura da sua imagem, do seu momento. Em menos de 2 minutos.
           </p>
         </div>
 

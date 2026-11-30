@@ -23,7 +23,7 @@
     --secondary-foreground: 30 36% 93%;
 
     --muted: 20 10% 14%;
-    --muted-foreground: 24 14% 67%;   /* #B8A99E taupe claro */
+    --muted-foreground: 26 16% 76%;   /* #C7BBB1 taupe claro — contraste AA no mobile */
 
     --accent: 30 51% 64%;             /* #D4A574 dourado pálido */
     --accent-foreground: 20 14% 5%;

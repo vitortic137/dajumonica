@@ -1,44 +1,62 @@
-import resultado1 from "@/assets/resultado-1.png";
-import resultado2 from "@/assets/resultado-2.png";
-import resultado3 from "@/assets/resultado-3.png";
+import resultado1 from "@/assets/resultado-1.webp";
+import resultado2 from "@/assets/resultado-2.webp";
+import resultado3 from "@/assets/resultado-3.webp";
+import BeforeAfterSlider from "./BeforeAfterSlider";
+import PrimaryCTA from "./PrimaryCTA";
 
 const pairs = [
-  { src: resultado1, alt: "Antes e depois: cabelo loiro longo transformado em chanel curto" },
-  { src: resultado2, alt: "Antes e depois: cabelo moreno longo transformado em chanel assimétrico" },
-  { src: resultado3, alt: "Antes e depois: cabelo escuro liso com franja e movimento" },
+  {
+    before: resultado1,
+    after: resultado2,
+    alt: "Antes e depois: cabelo longo transformado em chanel com movimento",
+    caption: "Corte autoral — movimento e leveza",
+  },
+  {
+    before: resultado2,
+    after: resultado3,
+    alt: "Antes e depois: transição para chanel assimétrico com franja",
+    caption: "Chanel assimétrico — baixa manutenção",
+  },
+  {
+    before: resultado3,
+    after: resultado1,
+    alt: "Antes e depois: cabelo liso com franja e movimento autoral",
+    caption: "Franja autoral — presença no dia a dia",
+  },
 ];
 
 export default function BeforeAfterSection() {
   return (
-    <section id="antes-depois" className="py-20 md:py-28 bg-background">
+    <section id="antes-depois" className="py-24 md:py-32 bg-background">
       <div className="container">
         <div className="text-center mb-14">
           <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3">
             Resultados
           </p>
+          <h2 className="font-display text-4xl md:text-5xl font-light italic mb-4">
+            Arraste e veja a transformação
+          </h2>
           <p className="font-body text-sm text-muted-foreground max-w-xl mx-auto">
-            O que muda quando a forma encontra a pessoa.
+            É isso que muda quando a forma encontra a pessoa. Arraste o controle
+            e compare o antes e o depois.
           </p>
         </div>
 
-        <div className="mx-auto flex flex-col gap-12" style={{ maxWidth: 880 }}>
+        <div className="mx-auto grid grid-cols-1 md:grid-cols-3 gap-8" style={{ maxWidth: 1100 }}>
           {pairs.map((p, i) => (
-            <div key={i} className="relative overflow-hidden rounded">
-              <img src={p.src} alt={p.alt} className="w-full h-auto block" loading="lazy" />
-              <span
-                className="absolute top-3 left-3 px-2 py-1 text-[10px] tracking-[0.25em] uppercase bg-background/70 backdrop-blur-sm rounded font-body"
-                style={{ color: "#B0A398" }}
-              >
-                Antes
-              </span>
-              <span
-                className="absolute top-3 right-3 px-2 py-1 text-[10px] tracking-[0.25em] uppercase bg-background/70 backdrop-blur-sm rounded font-body"
-                style={{ color: "#B89A5D" }}
-              >
-                Depois
-              </span>
+            <div key={i} className="flex flex-col gap-3">
+              <div className="relative aspect-[3/4] overflow-hidden rounded-lg">
+                <BeforeAfterSlider before={p.before} after={p.after} alt={p.alt} />
+              </div>
+              <p className="font-body text-xs tracking-wider uppercase text-muted-foreground text-center">
+                {p.caption}
+              </p>
             </div>
           ))}
+        </div>
+
+        <div className="mt-14 text-center">
+          <PrimaryCTA size="lg" source="results">Quero uma transformação dessas</PrimaryCTA>
         </div>
       </div>
     </section>

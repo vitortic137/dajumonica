@@ -1,9 +1,9 @@
-import galleryCurls from "@/assets/gallery-curls.jpg";
-import galleryCut from "@/assets/gallery-cut.jpg";
-import galleryColor from "@/assets/gallery-color.jpg";
-import gallerySmooth from "@/assets/gallery-smooth.jpg";
-import galleryCopper from "@/assets/gallery-copper.jpg";
-import galleryTextured from "@/assets/gallery-textured.jpg";
+import galleryCurls from "@/assets/gallery-curls.webp";
+import galleryCut from "@/assets/gallery-cut.webp";
+import galleryColor from "@/assets/gallery-color.webp";
+import gallerySmooth from "@/assets/gallery-smooth.webp";
+import galleryCopper from "@/assets/gallery-copper.webp";
+import galleryTextured from "@/assets/gallery-textured.webp";
 
 export type GalleryItem =
   | {
@@ -23,7 +23,7 @@ export type GalleryItem =
       featured?: boolean;
     };
 
-// Sample placeholder royalty-free videos (silent loops will be muted on player)
+// Galeria padrão — apenas pares antes/depois locais, sem dependência de vídeos externos.
 export const defaultGallery: GalleryItem[] = [
   {
     id: "ba-1",
@@ -46,27 +46,6 @@ export const defaultGallery: GalleryItem[] = [
     before: galleryCut,
     after: galleryCopper,
     caption: "Design de corte autoral",
-  },
-  {
-    id: "v-1",
-    type: "video",
-    src: "https://cdn.coverr.co/videos/coverr-a-woman-getting-her-hair-cut-1573/1080p.mp4",
-    poster: galleryCut,
-    caption: "Atendimento — corte",
-  },
-  {
-    id: "v-2",
-    type: "video",
-    src: "https://cdn.coverr.co/videos/coverr-hairdresser-cutting-hair-3787/1080p.mp4",
-    poster: galleryColor,
-    caption: "Atendimento — cor",
-  },
-  {
-    id: "v-3",
-    type: "video",
-    src: "https://cdn.coverr.co/videos/coverr-hair-stylist-blow-drying-hair-3789/1080p.mp4",
-    poster: galleryCurls,
-    caption: "Finalização",
   },
 ];
 

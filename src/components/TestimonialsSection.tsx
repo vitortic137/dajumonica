@@ -1,8 +1,8 @@
 import { useState, useEffect, useCallback } from "react";
 import { ChevronLeft, ChevronRight, Quote } from "lucide-react";
-import clientCurls from "@/assets/client-curls.png";
-import clientRed from "@/assets/client-red.png";
-import clientSmooth from "@/assets/client-smooth.png";
+import clientCurls from "@/assets/client-curls.webp";
+import clientRed from "@/assets/client-red.webp";
+import clientSmooth from "@/assets/client-smooth.webp";
 import PrimaryCTA from "./PrimaryCTA";
 
 // Configure entre 3 e 5 depoimentos. Substitua pelos reais quando recebidos.
@@ -71,6 +71,8 @@ export default function TestimonialsSection() {
                   src={t.image}
                   alt={t.name}
                   className="w-full h-full object-cover"
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
               <span className="font-body text-sm tracking-wider uppercase text-muted-foreground">
@@ -79,7 +81,7 @@ export default function TestimonialsSection() {
           </div>
 
             <div className="mt-8">
-              <PrimaryCTA size="lg">Quero meu horário com a Juju</PrimaryCTA>
+              <PrimaryCTA size="lg" source="testimonials">Quero viver essa experiência</PrimaryCTA>
             </div>
           </div>
 

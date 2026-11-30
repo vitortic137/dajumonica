@@ -1,7 +1,7 @@
 import { MapPin, Instagram, MessageCircle } from "lucide-react";
-import logo from "@/assets/logo-daju.png";
+import logo from "@/assets/logo-daju.webp";
 import PrimaryCTA from "./PrimaryCTA";
-import { WHATSAPP_LINK, INSTAGRAM_DAJU, SALON_ADDRESS } from "@/config/contact";
+import { WHATSAPP_MESSAGES, INSTAGRAM_DAJU, SALON_ADDRESS, getWhatsAppUrlWithMessage } from "@/config/contact";
 
 export default function ContactSection() {
   return (
@@ -18,7 +18,7 @@ export default function ContactSection() {
             Agende seu horário pelo WhatsApp e venha viver a experiência DAJU.
           </p>
 
-          <PrimaryCTA size="xl" className="mb-6">
+          <PrimaryCTA size="xl" source="contact" className="mb-6">
             Quero meu horário com a Juju
           </PrimaryCTA>
 
@@ -37,7 +37,7 @@ export default function ContactSection() {
               <span className="font-body text-sm">@dajuhairdesign</span>
             </a>
             <a
-              href={WHATSAPP_LINK}
+              href={getWhatsAppUrlWithMessage(WHATSAPP_MESSAGES.contact)}
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 hover:text-primary transition-colors"
@@ -55,7 +55,7 @@ export default function ContactSection() {
         {/* Footer */}
         <div className="mt-20 pt-8 border-t border-border flex flex-col items-center gap-4">
           <div className="w-full flex flex-col md:flex-row items-center justify-between gap-4">
-            <img src={logo} alt="DAJU hair design" className="h-[60px] w-[60px] opacity-90 object-contain" />
+            <img src={logo} alt="DAJU hair design" className="h-[60px] w-[60px] opacity-90 object-contain" loading="lazy" decoding="async" />
             <p className="font-body text-xs text-muted-foreground">
               © {new Date().getFullYear()} DAJU hair design. Todos os direitos reservados.
             </p>

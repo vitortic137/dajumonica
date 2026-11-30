@@ -1,5 +1,6 @@
 import { Archetype } from "./data";
 import { RotateCcw } from "lucide-react";
+import { getQuizWhatsAppMessage, getWhatsAppUrlWithMessage } from "@/config/contact";
 
 interface Props {
   archetype: Archetype;
@@ -7,15 +8,7 @@ interface Props {
 }
 
 function buildWhatsappURL(archetypeName: string, mode: "corte" | "experiencia") {
-  const base = (import.meta.env.VITE_WHATSAPP_URL as string) || "https://wa.me/5527996317759";
-  // Strip any existing query string and append our own text
-  const cleanBase = base.split("?")[0];
-  const subject =
-    mode === "corte"
-      ? "Gostaria de conversar sobre o Corte Autoral."
-      : "Gostaria de saber mais sobre a Experiência Completa.";
-  const text = `Oi Juju! Acabei de fazer o quiz no site e meu perfil foi ${archetypeName}. ${subject}`;
-  return `${cleanBase}?text=${encodeURIComponent(text)}`;
+  return getWhatsAppUrlWithMessage(getQuizWhatsAppMessage(archetypeName, mode));
 }
 
 export function QuizResult({ archetype, onRestart }: Props) {
