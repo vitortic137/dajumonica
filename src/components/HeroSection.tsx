@@ -5,23 +5,23 @@ import { SALON_LOCATION_SHORT } from "@/config/contact";
 
 export default function HeroSection() {
   return (
-    <section id="inicio" className="relative flex min-h-screen items-end overflow-hidden bg-background pb-24 md:pb-32">
+    <section id="inicio" className="relative flex min-h-[100svh] items-start overflow-hidden bg-background pb-24 pt-20 md:min-h-screen md:items-end md:pb-32 md:pt-0">
       <picture className="absolute inset-0">
         <source media="(min-width: 768px)" srcSet={heroDesktop} />
         <img
           src={heroMobile}
           alt="Juju Henriquez usando trench coat bege em um retrato editorial da DAJU hair design"
-          className="h-full w-full object-cover object-center"
+          className="h-full w-full object-cover object-[72%_center] md:object-[left_top]"
           decoding="async"
         />
       </picture>
 
       <div className="container relative z-10 w-full">
-        <div className="ml-auto w-[86%] max-w-2xl text-right md:w-[48%]">
+        <div className="ml-auto w-[70%] max-w-2xl text-right md:w-[48%]">
           <p className="mb-4 whitespace-nowrap font-body text-[10px] uppercase tracking-[0.14em] text-accent drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)] animate-fade-up md:text-xs md:tracking-[0.3em]">
             {SALON_LOCATION_SHORT}
           </p>
-          <h1 className="mb-4 font-display text-5xl font-light leading-[0.95] animate-fade-up md:text-7xl lg:text-8xl" style={{ animationDelay: "0.1s" }}>
+          <h1 className="mb-4 font-display text-4xl font-light leading-[0.95] animate-fade-up md:text-7xl lg:text-8xl" style={{ animationDelay: "0.1s" }}>
             Desperte sua<br />
             <span className="text-gradient italic">melhor versão</span>
           </h1>
