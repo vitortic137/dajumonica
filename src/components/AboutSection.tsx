@@ -5,7 +5,7 @@ export default function AboutSection() {
   return (
     <section id="sobre" className="py-24 md:py-32">
       <div className="container">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-20 items-center max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2 md:gap-16 max-w-6xl mx-auto">
           {/* Image */}
           <div className="relative">
             <div className="overflow-hidden rounded-lg">
@@ -24,7 +24,7 @@ export default function AboutSection() {
             <p className="font-body text-xs tracking-[0.3em] uppercase text-primary mb-3">
               Sobre
             </p>
-            <h2 className="font-display text-4xl md:text-5xl font-light italic mb-6">
+            <h2 className="font-display text-3xl md:text-4xl font-light italic mb-5">
               Juju Henriquez
             </h2>
             <div className="space-y-4 font-body text-sm md:text-base text-muted-foreground leading-relaxed">
