@@ -1,0 +1,9 @@
+# DAJU Hair Design
+
+> Salão artístico de Juju Henriquez em Itapuã, Vila Velha (ES). Corte autoral, design de cor natural, visagismo e modelagem de cachos.
+
+DAJU Hair Design é um espaço de hair design de alto padrão comandado pela cabeleireira Juju Henriquez, com mais de 20 anos de experiência. Atende em Vila Velha, ES, com foco em cortes de baixa manutenção, coloração natural e modelagem de cachos.
+
+## Pages
+
+- [Home](/): Apresentação do salão, serviços, depoimentos, galeria de resultados e contato.

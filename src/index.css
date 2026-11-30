@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter:wght@300;400;500;600;700&family=Italianno&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* DAJU v4 — Lunar / Cobre Rosé */
+    --background: 20 14% 5%;          /* #0E0C0B */
+    --foreground: 30 36% 93%;         /* #F5EFE8 */
+
+    --card: 20 12% 9%;                /* #1A1614 */
+    --card-foreground: 30 36% 93%;
+
+    --popover: 20 12% 9%;
+    --popover-foreground: 30 36% 93%;
+
+    --primary: 20 36% 55%;            /* #B87E5F cobre rosé */
+    --primary-foreground: 20 14% 5%;
+
+    --secondary: 20 12% 12%;
+    --secondary-foreground: 30 36% 93%;
+
+    --muted: 20 10% 14%;
+    --muted-foreground: 24 14% 67%;   /* #B8A99E taupe claro */
+
+    --accent: 30 51% 64%;             /* #D4A574 dourado pálido */
+    --accent-foreground: 20 14% 5%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 20 18% 18%;
+    --input: 20 18% 18%;
+    --ring: 20 36% 55%;
+
+    --radius: 0.25rem;
+
+    --neon: 325 100% 56%;             /* #FF1F8F neon raríssimo */
+
+    --font-display: 'Cormorant Garamond', serif;
+    --font-body: 'Inter', sans-serif;
+    --font-script: 'Italianno', cursive;
+
+    --gradient-accent: linear-gradient(135deg, hsl(20 36% 55%), hsl(30 51% 64%));
+    --shadow-glow: 0 0 30px hsl(20 36% 55% / 0.18);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display { font-family: var(--font-display); }
+  .font-body    { font-family: var(--font-body); }
+  .font-script  { font-family: var(--font-script); }
+
+  .text-gradient {
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .glow-shadow { box-shadow: var(--shadow-glow); }
+
+  .hover-neon:hover {
+    background-color: hsl(var(--neon)) !important;
+    color: hsl(var(--primary-foreground)) !important;
+    box-shadow: 0 0 24px hsl(var(--neon) / 0.45);
+  }
+}
+
+html { scroll-behavior: smooth; }

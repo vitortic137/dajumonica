@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  daju_sitemonica:
+    build: .
+    container_name: daju_sitemonica
+    restart: unless-stopped
+    environment:
+      - VIRTUAL_HOST=dajuhair.com.br,www.dajuhair.com.br
+      - LETSENCRYPT_HOST=dajuhair.com.br,www.dajuhair.com.br
+      - VIRTUAL_PORT=80
+      - LETSENCRYPT_EMAIL=contato@dajuhair.com.br
+    expose:
+      - "80"
+    networks:
+      - nginx-proxy
+
+volumes:
+  certs:
+    external: true
+  html:
+    external: true
+  vhost:
+    external: true
+
+networks:
+  nginx-proxy:
+    external: true
