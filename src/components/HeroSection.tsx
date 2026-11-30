@@ -1,15 +1,14 @@
 import heroDesktop from "@/assets/hero-desktop-final.webp";
-import heroMobile from "@/assets/hero-mobile-final.webp";
 import PrimaryCTA from "./PrimaryCTA";
 import { SALON_LOCATION_SHORT } from "@/config/contact";
 
 export default function HeroSection() {
   return (
-    <section id="inicio" className="relative flex min-h-[100svh] items-start overflow-hidden bg-background pb-24 pt-20 md:min-h-screen md:items-end md:pb-32 md:pt-0">
-      <picture className="absolute inset-0">
+    <section id="inicio" className="relative flex min-h-[100svh] items-center overflow-hidden bg-black pb-24 md:min-h-screen md:items-end md:bg-background md:pb-32">
+      <picture className="absolute inset-0 hidden md:block">
         <source media="(min-width: 768px)" srcSet={heroDesktop} />
         <img
-          src={heroMobile}
+          src={heroDesktop}
           alt="Juju Henriquez usando trench coat bege em um retrato editorial da DAJU hair design"
           className="h-full w-full object-cover object-[72%_center] md:object-[left_top]"
           decoding="async"
@@ -17,7 +16,7 @@ export default function HeroSection() {
       </picture>
 
       <div className="container relative z-10 w-full">
-        <div className="ml-auto w-[70%] max-w-2xl text-right md:w-[48%]">
+        <div className="mx-auto w-[92%] max-w-2xl text-center md:ml-auto md:w-[48%] md:text-right">
           <p className="mb-4 whitespace-nowrap font-body text-[10px] uppercase tracking-[0.14em] text-accent drop-shadow-[0_1px_4px_rgba(0,0,0,0.8)] animate-fade-up md:text-xs md:tracking-[0.3em]">
             {SALON_LOCATION_SHORT}
           </p>
@@ -25,7 +24,7 @@ export default function HeroSection() {
             Desperte sua<br />
             <span className="text-gradient italic">melhor versão</span>
           </h1>
-          <p className="mb-8 ml-auto max-w-md font-body text-sm leading-relaxed text-foreground/90 drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)] animate-fade-up md:text-base" style={{ animationDelay: "0.15s" }}>
+          <p className="mx-auto mb-8 max-w-md font-body md:ml-auto text-sm leading-relaxed text-foreground/90 drop-shadow-[0_1px_6px_rgba(0,0,0,0.9)] animate-fade-up md:text-base" style={{ animationDelay: "0.15s" }}>
             Cortes autorais de baixa manutenção pensados para revelar a sua beleza
             natural — com movimento, leveza e presença todos os dias.
           </p>
