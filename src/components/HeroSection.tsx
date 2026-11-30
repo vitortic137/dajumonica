@@ -1,4 +1,4 @@
-import heroImage from "@/assets/hero-desktop-new.webp";
+import heroImage from "@/assets/hero-desktop-preferred.webp";
 import PrimaryCTA from "./PrimaryCTA";
 import { SALON_LOCATION_SHORT } from "@/config/contact";
 
@@ -7,7 +7,7 @@ export default function HeroSection() {
     <section id="inicio" className="relative flex min-h-screen items-end overflow-hidden bg-background pb-10 md:pb-32">
       <img
         src={heroImage}
-        alt="Juju Henriquez usando trench coat bege em um retrato editorial da DAJU hair design"
+        alt="Juju Henriquez usando trench coat bege em um retrato editorial da DAJU hair design, com fundo escuro"
         className="absolute inset-0 h-full w-full object-cover object-[28%_center] md:object-center"
         decoding="async"
       />
